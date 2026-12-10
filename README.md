@@ -1,36 +1,14 @@
 <img src="banner.svg" width="100%" alt="Mahen Mahindaratne: Systems, Infrastructure, Linux">
 
-> Hands-on systems work, automation scripts, and self-hosted tooling built for clarity and reliability.
-
 <img src="heading-focus.svg" width="100%" alt="Overview">
 
-- 🔶 Linux environment administration, service automation, and custom tooling
-- 🔶 Clean, low-overhead interfaces with predictable behavior
-- 🔶 Practical problem-solving across operating systems and local workflows
+<img src="card-overview.svg" width="100%" alt="Systems work, automation and self-hosted tooling: Linux administration, low-overhead interfaces, practical problem-solving">
 
 <img src="heading-projects.svg" width="100%" alt="Projects and work">
 
-### Sentinel Authentication Engine
+<img src="card-sentinel.svg" width="100%" alt="Sentinel Authentication Engine, active: two-factor sign-in, recovery codes, verified audit log, CSRF tokens, 30 minute idle and 8 hour session limits">
 
-![Status: Active](https://img.shields.io/badge/STATUS-ACTIVE-38b27c?style=flat-square&labelColor=0a0907)
-
-A session-based operator console, built into my portfolio site.
-
-| Layer | Detail |
-| --- | --- |
-| **Sign-in** | Password with two-factor authentication |
-| **Second factor** | Authenticator app codes and single-use recovery codes |
-| **Audit** | Log with chain integrity verification |
-| **Requests** | CSRF tokens on authenticated requests |
-| **Sessions** | 30 minutes idle, 8 hours maximum |
-
-The front end is plain JavaScript, HTML and CSS, with no framework.
-
-### Desktop & System Utilities
-
-![Status: Ongoing](https://img.shields.io/badge/STATUS-ONGOING-d4a13a?style=flat-square&labelColor=0a0907)
-
-Custom desktop utilities, status monitors, and lightweight workflow helpers tuned for daily use.
+<img src="card-utilities.svg" width="100%" alt="Desktop and System Utilities, ongoing: desktop utilities, status monitors and workflow helpers">
 
 <img src="heading-toolbox.svg" width="100%" alt="Toolbox">
 
